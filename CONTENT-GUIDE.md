@@ -72,7 +72,7 @@ The page visually reads as finished. The parts meant to be replaced are marked i
 
 - Reflections end with **“Draft reflection · chapter lead · replace after the group discussion.”**
 - Sample charts and polls say **“Sample”** or **“Illustrative only.”**
-- Member roles on `members.html` are the final division of work: Christopher Luke B. Pesca is credited as main developer (built the whole website); the other five members are credited for chapter content.
+- Member roles on `members.html` are the final division of work: each member is credited for their chapter content and peer reviews; no member is singled out as main developer or site builder.
 
 Search for those phrases before submission.
 
@@ -128,7 +128,7 @@ The GAS model is attributed to Hans Selye in the module footnote. The chart is a
 ### members.html
 
 - Six `.member` cards: name, role, content focus, review assignment; all six members have self-supplied portraits (`.member__photo`), each with an `object-position` modifier class.
-- Christopher Luke B. Pesca is the main developer and built the entire site; the other members gathered chapter content. The same credit appears in the footer of every page and in the home people list.
+- All six members are presented in the same way: chapter content and review assignment. There is no separate developer credit in the footer, the home people list, or the roles section.
 - `.workflow`: plan, build, review.
 - Privacy section: the public-site rules and the group's checklist.
 
@@ -248,7 +248,6 @@ Before publishing, search the HTML for phone-number patterns, `@` handles, and a
 | GSAP + ScrollTrigger | Local vendor copy, GSAP standard licence |
 | Lenis | Local vendor copy, MIT licence |
 | Member portraits (`assets/img/pesca.jpg`, `djullian.jpg`, `elhex.jpg`, `jaymatthew.jpg`, `johnlouie.jpg`, `lym.jpg`) | Photos supplied by the six members themselves; resized to 800px wide and compressed locally |
-| Website build | Christopher Luke B. Pesca (main developer) |
 
 The footer carries a short credit line. If you add a photo, icon set, or code snippet, add its credit there or in the section where it appears.
 
