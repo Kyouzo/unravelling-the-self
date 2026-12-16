@@ -41,7 +41,7 @@ D:\Activities\UTS\
 ├─ assets\
 │  ├─ css\site.css         All styling
 │  ├─ js\site.js           All behaviour (GSAP, Lenis, widgets)
-│  ├─ img\                 EVSU seal and favicons, member portraits (lym.jpg, pesca.jpg)
+│  ├─ img\                 EVSU seal and favicons, member portraits (pesca.jpg, djullian.jpg, elhex.jpg, jaymatthew.jpg, johnlouie.jpg, lym.jpg)
 │  └─ vendor\              GSAP, ScrollTrigger, Lenis (local copies)
 └─ CONTENT-GUIDE.md        This file
 ```
@@ -125,7 +125,7 @@ The GAS model is attributed to Hans Selye in the module footnote. The chart is a
 
 ### members.html
 
-- Six `.member` cards: name, role, content focus, review assignment; Christopher Luke Pesca and Lym Ponferrada also have self-supplied portraits (`.member__photo`).
+- Six `.member` cards: name, role, content focus, review assignment; all six members have self-supplied portraits (`.member__photo`), each with an `object-position` modifier class.
 - Christopher Luke B. Pesca is the main developer and built the entire site; the other members gathered chapter content. The same credit appears in the footer of every page and in the home people list.
 - `.workflow`: plan, build, review.
 - Privacy section: the public-site rules and the group's checklist.
@@ -243,7 +243,7 @@ Before publishing, search the HTML for phone-number patterns, `@` handles, and a
 | Fraunces, Inter, IBM Plex Mono | Google Fonts (SIL Open Font License) |
 | GSAP + ScrollTrigger | Local vendor copy, GSAP standard licence |
 | Lenis | Local vendor copy, MIT licence |
-| Member portraits (`assets/img/lym.jpg`, `assets/img/pesca.jpg`) | Photos supplied by Lym Ponferrada and Christopher Luke B. Pesca; resized and compressed locally |
+| Member portraits (`assets/img/pesca.jpg`, `djullian.jpg`, `elhex.jpg`, `jaymatthew.jpg`, `johnlouie.jpg`, `lym.jpg`) | Photos supplied by the six members themselves; resized to 800px wide and compressed locally |
 | Website build | Christopher Luke B. Pesca (main developer) |
 
 The footer carries a short credit line. If you add a photo, icon set, or code snippet, add its credit there or in the section where it appears.

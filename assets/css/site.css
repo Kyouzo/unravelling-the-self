@@ -2363,6 +2363,22 @@ html.is-locked body {
   object-position: 50% 30%;
 }
 
+.member__photo--djullian {
+  object-position: 50% 26%;
+}
+
+.member__photo--elhex {
+  object-position: 50% 6%;
+}
+
+.member__photo--jaymatthew {
+  object-position: 50% 50%;
+}
+
+.member__photo--johnlouie {
+  object-position: 50% 50%;
+}
+
 .member:hover .member__photo {
   transform: scale(1.03);
   filter: saturate(1) contrast(1.04);
@@ -2389,19 +2405,6 @@ html.is-locked body {
   font-size: 8.5px;
   letter-spacing: 0.12em;
   color: var(--ink-3);
-}
-
-.member__mono {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  background: var(--maroon);
-  color: var(--gold-bright);
-  font-family: var(--font-display);
-  font-weight: 350;
-  font-size: 23px;
-  letter-spacing: 0.02em;
 }
 
 .member__name {
