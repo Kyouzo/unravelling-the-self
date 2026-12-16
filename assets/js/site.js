@@ -1,6 +1,6 @@
 /* ==========================================================================
    Unravelling the Self — site behaviour
-   EVSU · BSIT Final Collaborative Output
+   EVSU · BSIT-1C Final Collaborative Output
    --------------------------------------------------------------------------
    01. Boot: GSAP + ScrollTrigger + Lenis
    02. Header, mobile menu, dropdown, progress

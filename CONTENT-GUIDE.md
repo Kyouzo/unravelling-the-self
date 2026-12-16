@@ -41,7 +41,7 @@ D:\Activities\UTS\
 ├─ assets\
 │  ├─ css\site.css         All styling
 │  ├─ js\site.js           All behaviour (GSAP, Lenis, widgets)
-│  ├─ img\                 EVSU seal and favicons
+│  ├─ img\                 EVSU seal and favicons, member portraits (lym.jpg, pesca.jpg)
 │  └─ vendor\              GSAP, ScrollTrigger, Lenis (local copies)
 └─ CONTENT-GUIDE.md        This file
 ```
@@ -70,7 +70,7 @@ The page visually reads as finished. The parts meant to be replaced are marked i
 
 - Reflections end with **“Draft reflection · chapter lead · replace after the group discussion.”**
 - Sample charts and polls say **“Sample”** or **“Illustrative only.”**
-- The members page says **“Draft roles.”**
+- Member roles on `members.html` are the final division of work: Christopher Luke B. Pesca is credited as main developer (built the whole website); the other five members are credited for chapter content.
 
 Search for those phrases before submission.
 
@@ -125,11 +125,12 @@ The GAS model is attributed to Hans Selye in the module footnote. The chart is a
 
 ### members.html
 
-- Six `.member` cards: initials, name, role, focus, review assignment.
+- Six `.member` cards: name, role, content focus, review assignment; Christopher Luke Pesca and Lym Ponferrada also have self-supplied portraits (`.member__photo`).
+- Christopher Luke B. Pesca is the main developer and built the entire site; the other members gathered chapter content. The same credit appears in the footer of every page and in the home people list.
 - `.workflow`: plan, build, review.
 - Privacy section: the public-site rules and the group's checklist.
 
-Roles are drafts. Change names or redistribute chapters here **and** in `index.html`, and update the chapter leads in each `.phero__meta`.
+Section **BSIT-1C** appears in the brand subtitle, mobile menu footer, page footers, hero kickers, and members meta. Change names, roles, or portraits here **and** in `index.html`, and update the chapter leads in each `.phero__meta`.
 
 ---
 
@@ -242,6 +243,8 @@ Before publishing, search the HTML for phone-number patterns, `@` handles, and a
 | Fraunces, Inter, IBM Plex Mono | Google Fonts (SIL Open Font License) |
 | GSAP + ScrollTrigger | Local vendor copy, GSAP standard licence |
 | Lenis | Local vendor copy, MIT licence |
+| Member portraits (`assets/img/lym.jpg`, `assets/img/pesca.jpg`) | Photos supplied by Lym Ponferrada and Christopher Luke B. Pesca; resized and compressed locally |
+| Website build | Christopher Luke B. Pesca (main developer) |
 
 The footer carries a short credit line. If you add a photo, icon set, or code snippet, add its credit there or in the section where it appears.
 
