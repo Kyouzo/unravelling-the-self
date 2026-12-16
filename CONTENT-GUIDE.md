@@ -34,6 +34,10 @@ D:\Activities\UTS\
 ├─ digital-self.html       Chapter 06 · Digital Self
 ├─ health.html             Chapter 07 · Taking Care of One's Health
 ├─ members.html            Members, roles, workflow, privacy
+├─ 404.html                Not-found page (served by Vercel / GitHub Pages on bad URLs)
+├─ vercel.json             Vercel config: clean URLs, cache + security headers
+├─ .vercelignore           Files kept out of a Vercel upload
+├─ .nojekyll               Tells GitHub Pages to serve files as-is
 ├─ assets\
 │  ├─ css\site.css         All styling
 │  ├─ js\site.js           All behaviour (GSAP, Lenis, widgets)
@@ -294,21 +298,30 @@ Do not replace the seal with a modified or unofficial version.
 
 ## 10. Publishing
 
-Any static host works. Two simple options:
+Any static host works. The repo ships with config for both GitHub Pages and Vercel.
+
+**Vercel (recommended for a clean URL)**
+
+1. Sign in at `vercel.com` with GitHub.
+2. **Add New → Project**, pick the `unravelling-the-self` repository, and leave every build setting at its default (Framework Preset: Other, no build command, output directory root).
+3. Deploy. The site goes live on `unravelling-the-self.vercel.app`.
+
+`vercel.json` already sets `cleanUrls` (so `/physical` and `/physical.html` both reach chapter 01; the `.html` links redirect to the clean form), `trailingSlash: false` (keeps `assets/` relative paths resolving from the root), long cache on the vendored libraries, and `nosniff` / referrer headers. `404.html` is picked up automatically for unknown URLs. Pushing to `main` redeploys automatically.
+
+If you deploy with the CLI instead: `npx vercel --prod` from this folder, after `npx vercel login`. `.vercelignore` keeps `.opencode`, the source PDF, and this guide out of the upload.
 
 **GitHub Pages**
 
-1. Create a repository and upload the contents of this folder (not the folder itself).
-2. Settings → Pages → deploy from the `main` branch, root folder.
-3. Share the generated URL.
+1. Already enabled on `main` / root for `Kyouzo/unravelling-the-self`.
+2. For a new repo: upload the contents of this folder (not the folder itself), then Settings → Pages → deploy from `main`, root folder.
 
 **Netlify Drop**
 
 1. Open `app.netlify.com/drop`.
-2. Drag the `UTS` folder onto the page.
+2. Drag the contents of the `UTS` folder onto the page (not the folder itself).
 3. Rename the site and copy the URL.
 
-Both keep the relative paths intact. The only external dependency at runtime is Google Fonts; the animation libraries are vendored locally.
+All of them keep the relative paths intact. The only external dependency at runtime is Google Fonts; the animation libraries are vendored locally.
 
 ---
 
