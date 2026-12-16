@@ -197,6 +197,10 @@
 
   /* 04. Budget / screen-time bars ---------------------------------------- */
 
+  document.querySelectorAll(".budget__fill[data-w]").forEach(function (fill) {
+    fill.style.setProperty("--w", fill.getAttribute("data-w") + "%");
+  });
+
   var budgetBlocks = document.querySelectorAll(".budget");
   if (budgetBlocks.length) {
     if (motionOn && window.ScrollTrigger) {

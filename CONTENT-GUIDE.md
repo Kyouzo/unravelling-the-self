@@ -48,6 +48,8 @@ D:\Activities\UTS\
 
 Keep the folder structure. Every page references `assets/…` with relative paths, so the whole folder can be uploaded to any static host.
 
+Layers are kept apart: `.html` files hold markup only, all styling lives in `assets/css/site.css`, and all behaviour lives in `assets/js/site.js`. There are no `<style>` blocks, no inline `<script>`, and no `style="…"` attributes in the HTML; pages only link the stylesheet and load the scripts at the bottom.
+
 ---
 
 ## 3. Shared page anatomy
@@ -155,16 +157,18 @@ The percentages are calculated by `site.js` when a visitor votes.
 
 ### Budget — material-self.html
 
-Bar widths are set inline:
+Bar widths live in data attributes, not inline style:
 
 ```html
-<i class="budget__fill" style="--w: 34%"></i>
+<i class="budget__fill" data-w="34"></i>
 ```
 
-1. Replace each `--w` value with the new percentage.
+1. Replace each `data-w` number with the new percentage.
 2. Update the visible `.budget__pct` text to match.
 3. Make the shares add up to 100%.
 4. Report ranges or averages only — never a classmate's actual allowance.
+
+`site.js` turns each `data-w` into the `--w` custom property when the page loads; the bar animates when the block scrolls into view.
 
 ### Screen time — digital-self.html
 
