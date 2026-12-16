@@ -1,6 +1,6 @@
 /* ==========================================================================
    Unravelling the Self — site stylesheet
-   EVSU · BSIT Final Collaborative Output
+   Eastern Visayas State University · BSIT-1C Final Collaborative Output
    --------------------------------------------------------------------------
    Contents
    01. Tokens
@@ -2905,6 +2905,30 @@ html.is-locked body {
     --gutter: 20px;
   }
 
+  .brand {
+    gap: 10px;
+  }
+
+  .brand__name {
+    font-size: 16px;
+  }
+
+  .brand__sub {
+    font-size: 7.5px;
+    letter-spacing: 0.09em;
+    line-height: 1.45;
+    margin-top: 3px;
+  }
+
+  .brand__uni,
+  .brand__sec {
+    display: block;
+  }
+
+  .brand__dot {
+    display: none;
+  }
+
   .hero {
     padding-top: 116px;
   }
@@ -3009,6 +3033,27 @@ html.is-locked body {
 
   .next__in {
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand {
+    gap: 9px;
+  }
+
+  .brand__medal {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand__medal img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand__sub {
+    font-size: 7px;
+    letter-spacing: 0.05em;
   }
 }
 

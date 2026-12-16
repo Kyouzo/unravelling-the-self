@@ -54,7 +54,7 @@ Keep the folder structure. Every page references `assets/…` with relative path
 
 All pages repeat the same header and footer. If you add a chapter or change a nav label, update **every** `.html` file.
 
-- **Header** — brand, primary nav, chapter dropdown, CTA, mobile menu button, scroll progress bar.
+- **Header** — brand (`Eastern Visayas State University · BSIT-1C` under the site name; it breaks to two lines at 520px and below via `.brand__uni` / `.brand__sec`), primary nav, chapter dropdown, CTA, mobile menu button, scroll progress bar.
 - **Mobile menu** — the `div.menu` block after the header.
 - **Footer** — seal, chapter links, site links, credits.
 
@@ -130,7 +130,7 @@ The GAS model is attributed to Hans Selye in the module footnote. The chart is a
 - `.workflow`: plan, build, review.
 - Privacy section: the public-site rules and the group's checklist.
 
-Section **BSIT-1C** appears in the brand subtitle, mobile menu footer, page footers, hero kickers, and members meta. Change names, roles, or portraits here **and** in `index.html`, and update the chapter leads in each `.phero__meta`.
+The brand subtitle carries **Eastern Visayas State University · BSIT-1C**, and **BSIT-1C** also appears in the mobile menu footer, page footers, chapter hero kickers, and members meta. The home hero has no kicker — the subtitle lives in the header instead; the course name sits in the hero meta ("Understanding the Self"). Change names, roles, or portraits here **and** in `index.html`, and update the chapter leads in each `.phero__meta`.
 
 ---
 
